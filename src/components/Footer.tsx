@@ -1,7 +1,7 @@
 import React from 'react';
 import { AposLogo } from './AposLogo';
 import { APOS_CONTACT } from '../data/aposData';
-import { Phone, MessageCircle, Mail, Heart, Smartphone } from 'lucide-react';
+import { Phone, MessageCircle, Mail, Heart, Smartphone, ShieldCheck } from 'lucide-react';
 
 interface FooterProps {
   onOpenEnrollment: () => void;
@@ -133,8 +133,25 @@ export const Footer: React.FC<FooterProps> = ({ onOpenEnrollment }) => {
 
         </div>
 
+        {/* Company registration */}
+        <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 text-xs text-slate-400">
+          <ShieldCheck className="w-4 h-4 text-amber-400 shrink-0" />
+          <p className="leading-relaxed">
+            Ameer Popcornwala Online School (SMC-Private) Limited is a company registered with the Securities and Exchange Commission of Pakistan (SECP).
+            Corporate ID: 0371722.{' '}
+            <a
+              href="https://leap.secp.gov.pk/#/verify-company-info/0371722"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-amber-400 hover:text-amber-300 underline underline-offset-2"
+            >
+              Verify on SECP
+            </a>
+          </p>
+        </div>
+
         {/* Sub-Footer */}
-        <div className="mt-12 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="mt-6 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
             © {new Date().getFullYear()} APOS School (Ameer PopcornWala Online School). All Rights Reserved.
           </div>

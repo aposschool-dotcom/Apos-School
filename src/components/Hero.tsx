@@ -1,6 +1,6 @@
 import React from 'react';
 import { APOS_CONTACT } from '../data/aposData';
-import { ArrowRight, Smartphone, Gift, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, Smartphone, Gift, CheckCircle2, ShieldCheck } from 'lucide-react';
 
 interface HeroProps {
   onOpenEnrollment: () => void;
@@ -55,6 +55,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnrollment, onExploreCourses }
               <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-emerald-400" /> Rs. 500 every 10 days</span>
               <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-emerald-400" /> WhatsApp: {APOS_CONTACT.phoneFormatted}</span>
             </div>
+
+            <a
+              href="https://leap.secp.gov.pk/#/verify-company-info/0371722"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-900/50 border border-emerald-700/50 text-xs sm:text-sm text-emerald-100 hover:bg-emerald-900/80 transition-colors"
+            >
+              <ShieldCheck className="w-4 h-4 text-amber-300" />
+              Registered with SECP (Corporate ID 0371722)
+            </a>
           </div>
 
           <div className="lg:col-span-5">
